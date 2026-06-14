@@ -1,2 +1,13 @@
-# PRODIGY_WD_01
-Responsive Landing Page created for Prodigy InfoTech Web Development Internship Task-01 using HTML, CSS and JavaScript.
+# PRODIGY_WD_01 Premium
+
+Features:
+- Fixed Navigation Bar
+- Scroll Color Change
+- Hover Effects
+- Mobile Hamburger Menu
+- Responsive Design
+- Portfolio Section
+- Modern UI Animations
+
+Tech Stack:
+HTML, CSS, JavaScript
